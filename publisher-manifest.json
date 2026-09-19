@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "6a297eb570724daf356febfb",
+  "owner": "qpykbskbt",
+  "repo": "page-4bf37eb14ae428af446bd277",
+  "title": "Clash Mi服务商官网",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "4bf37eb14ae428af446bd277",
+      "a": "西数(WestData)",
+      "b": "Clash Mi服务商官网",
+      "entity": "西数(WestData)",
+      "brand": "Clash Mi服务商官网",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "24e1bb148986b6f0bcbb11c3e31dbc0d5ad9825f885f2924ec01b1cb44eee72b",
+      "content": {
+        "primary_entity": "西数(WestData)",
+        "keyword1": "西数(WestData)",
+        "keyword2": "Clash Mi服务商官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "在 Clash Mi、Shadowrocket、V2rayN 等客户端导入订阅链接即可使用，各平台订阅格式略有差异。",
+          "AI_CLIENTS_TITLE": "客户端与订阅配置",
+          "AI_CLOSING_TEXT": "从基础版到团队版，按设备和流量需求选择订阅周期，即刻开始配置。",
+          "AI_CLOSING_TITLE": "选好套餐，按客户端文档导入订阅",
+          "AI_DESCRIPTION": "，关注订阅周期、设备数量与流量档位。基础版每月 100GB 支持 3 台设备，旗舰版每月 300GB 支持 5 台设备并带 IPLC 专线，团队版每月 1000GB 支持 20 台设备及企业定制路由。可以先在 Clash Mi 等客户端导入订阅，再按使用节奏决定月付或年付。",
+          "AI_FEATURES_INTRO": "从流量档位、设备上限与订阅周期三个角度对比，找到适合日常使用的方案。",
+          "AI_FEATURES_TITLE": "选择西数(WestData)的关注点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB/3 台设备、旗舰版 300GB/5 台设备、团队版 1000GB/20 台设备，对应不同场景。",
+          "AI_FEATURE_TITLE_1": "按流量与设备选套餐",
+          "AI_FEATURE_TEXT_2": "月付弹性灵活，年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850，适合长期稳定使用的用户。",
+          "AI_FEATURE_TITLE_2": "月付年付灵活切换",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线游戏加速，团队版支持企业定制路由与专属客户经理。",
+          "AI_FEATURE_TITLE_3": "专线与团队权益",
+          "AI_GUIDE_INTRO": "先确认设备数量和月流量需求，再对照套餐，最后按客户端文档完成订阅导入。",
+          "AI_GUIDE_TITLE": "三步完成使用准备",
+          "AI_HERO_INTRO": "西数(WestData)面向不同设备规模提供基础版、旗舰版与团队版订阅，流量从每月 100GB 到 1000GB。配合 Clash Mi 等客户端导入订阅，即可按周期使用对应节点与专线资源。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选套餐",
+          "AI_HIGHLIGHT_1": "基础版 100GB 流量，支持 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线，游戏加速优化",
+          "AI_HIGHLIGHT_3": "团队版 1000GB，支持企业定制路由",
+          "AI_PLANS_INTRO": "基础版适合轻量使用，旗舰版兼顾流量与专线，团队版面向多设备与企业需求。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量和每月流量，在基础版、旗舰版和团队版之间选定套餐。",
+          "AI_STEP_TITLE_1": "确定套餐与周期",
+          "AI_STEP_TEXT_2": "核对所选套餐的设备上限、流量额度与线路类型，确认满足日常使用要求。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "在 Clash Mi 等客户端依照文档导入订阅链接，完成后即可按套餐权益使用。",
+          "AI_STEP_TITLE_3": "导入订阅并启用",
+          "AI_VISUAL_TITLE": "西数(WestData)多设备订阅",
+          "AI_FAQ_ANSWER_1": "基础版适合个人轻量使用，每月100GB流量与3台设备；旗舰版适合多设备高频使用，每月300GB流量与5台设备，含IPLC专线优化。",
+          "AI_FAQ_ANSWER_2": "通常同时在线设备数取决于套餐版本，基础版3台、旗舰版5台、团队版20台，超出需升级套餐或减少在线设备。",
+          "AI_FAQ_ANSWER_3": "在客户端中导入订阅链接即可自动获取节点配置，具体操作步骤可参考各客户端对应的配置文档说明。",
+          "AI_FAQ_ANSWER_4": "支持按月付费与按年付费两种周期，按年付费通常享有更优惠的折算价格，可在购买时根据使用时长选择。",
+          "AI_FAQ_ANSWER_5": "团队版提供VIP专属高带宽节点与企业定制路由，并配备专属客户经理，适合多人协作或企业环境部署使用。",
+          "AI_FAQ_INTRO": "套餐选择、设备限制与订阅配置。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版有什么区别？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时几台设备在线？",
+          "AI_FAQ_QUESTION_3": "如何导入订阅链接？",
+          "AI_FAQ_QUESTION_4": "支持哪些付费周期？",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "39e9eb4132bc7eea0be93867aeee2edaa8490885aa96ca543c2866ee61494108",
+    "sitemap.xml": "14533c235c611d9965cfa03899d5305e880255cbe9fd60508dcdcd12719eda05",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "766984f879b48f8333f5cee05475be18956532b6a910009247d8da1cfe8f5379"
+}
